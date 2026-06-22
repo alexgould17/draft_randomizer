@@ -1,0 +1,147 @@
+[
+  {
+    "avatar": "ba2f7c09e351afc9e821be29774d0cf6",
+    "display_name": "MPrescott",
+    "is_bot": false,
+    "is_owner": true,
+    "league_id": "1374897766563581952",
+    "metadata": {
+      "allow_pn": "on",
+      "archived": "off",
+      "avatar": "https://sleepercdn.com/uploads/f1aa6adbb5323eda7eddfe3f88057b8b",
+      "mention_pn": "on",
+      "team_name": "HE IS RISEN"
+    },
+    "settings": null,
+    "user_id": "609104939725180928"
+  },
+  {
+    "avatar": "d6166cf5a062e1d573f97f557a4e426a",
+    "display_name": "scuzzle",
+    "is_bot": false,
+    "is_owner": false,
+    "league_id": "1374897766563581952",
+    "metadata": {
+      "allow_pn": "on",
+      "avatar": "https://sleepercdn.com/uploads/bc3b05c65793be433024f1d953bcca54.jpg",
+      "mention_pn": "on",
+      "team_name": "MEGA ASS"
+    },
+    "settings": null,
+    "user_id": "992195757744644096"
+  },
+  {
+    "avatar": "a3c8dafc2c402cd521d938f2af6eeac4",
+    "display_name": "Barnesworthy",
+    "is_bot": false,
+    "is_owner": false,
+    "league_id": "1374897766563581952",
+    "metadata": {
+      "allow_pn": "on",
+      "avatar": "https://sleepercdn.com/uploads/c26a62b1daac52971854a4a908db0958.jpg",
+      "mention_pn": "on",
+      "team_name": "Saquon\u2019sPRTeam"
+    },
+    "settings": null,
+    "user_id": "996968438515994624"
+  },
+  {
+    "avatar": "b7ba69a02f6f0da161e8f36f876b3391",
+    "display_name": "alexgould17",
+    "is_bot": false,
+    "is_owner": false,
+    "league_id": "1374897766563581952",
+    "metadata": {
+      "allow_pn": "on",
+      "avatar": "https://sleepercdn.com/uploads/8656d852987904303bcbe0be064eab9c",
+      "mention_pn": "on",
+      "team_name": "Fidel Castbro"
+    },
+    "settings": null,
+    "user_id": "996973748823592960"
+  },
+  {
+    "avatar": "0805fcfecd9eaad2f1bd513f5c6c41cd",
+    "display_name": "funkycold89",
+    "is_bot": false,
+    "is_owner": false,
+    "league_id": "1374897766563581952",
+    "metadata": {
+      "allow_pn": "on",
+      "allow_sms": "on",
+      "mention_pn": "on",
+      "team_name": "FunkyClaw"
+    },
+    "settings": null,
+    "user_id": "996979375251718144"
+  },
+  {
+    "avatar": "94a9096a3543d0000eafaa5e7234a676",
+    "display_name": "angryape5",
+    "is_bot": false,
+    "is_owner": false,
+    "league_id": "1374897766563581952",
+    "metadata": {
+      "allow_pn": "on",
+      "avatar": "https://sleepercdn.com/uploads/52de0febbc27b95569f28fad9d3f0b77.jpg",
+      "league_report_pn": "on",
+      "mascot_message": "off",
+      "mention_pn": "on",
+      "player_like_pn": "on",
+      "player_nickname_update": "off",
+      "team_name": "Aikmans smelling salts",
+      "team_name_update": "off",
+      "trade_block_pn": "on",
+      "transaction_commissioner": "on",
+      "transaction_free_agent": "off",
+      "transaction_trade": "on",
+      "transaction_waiver": "off",
+      "user_message_pn": "on"
+    },
+    "settings": null,
+    "user_id": "996982252024184832"
+  },
+  {
+    "avatar": "e7af4deab0289b4f5505646424895246",
+    "display_name": "salmonfish",
+    "is_bot": false,
+    "is_owner": false,
+    "league_id": "1374897766563581952",
+    "metadata": {
+      "allow_pn": "on",
+      "allow_sms": "on",
+      "avatar": "https://sleepercdn.com/uploads/3f924346b04215ddbc2c9c76e8399a8e.jpg",
+      "league_report_pn": "off",
+      "mascot_message": "off",
+      "mention_pn": "on",
+      "player_like_pn": "off",
+      "player_nickname_update": "off",
+      "team_name": "MixonMyBallsInNutButter",
+      "team_name_update": "off",
+      "trade_block_pn": "off",
+      "transaction_commissioner": "off",
+      "transaction_free_agent": "off",
+      "transaction_trade": "off",
+      "transaction_waiver": "off",
+      "user_message_pn": "off"
+    },
+    "settings": null,
+    "user_id": "996995329570521088"
+  },
+  {
+    "avatar": "82aec8e811b839b8ec25d7b458afd57b",
+    "display_name": "thugnasty5044",
+    "is_bot": false,
+    "is_owner": false,
+    "league_id": "1374897766563581952",
+    "metadata": {
+      "allow_pn": "on",
+      "allow_sms": "on",
+      "avatar": "https://sleepercdn.com/uploads/a3cd00ddb25ca06d96261d5b81266f16.jpg",
+      "mention_pn": "on",
+      "team_name": "PLZ_no_PLUG"
+    },
+    "settings": null,
+    "user_id": "997529685145821184"
+  }
+]
